@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/contact.css">
+    <link rel="icon" href="../assets/images/home.png" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/images/home.png">
+</head>
+
+
+<body>
+    <header>
+        <!-- ナビゲーションバー -->
+        <nav>
+            <div class="menu-icon" id="menuIcon">☰</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../about/about.html">ABOUT</a></li>
+                <li><a href="../price/price.html">PRICE</a></li>
+                <li><a href="../access/access.html">ACCESS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <h1>CONTACT</h1>
+    </header>
+
+
+    <main>
+        <section class="pd-sec" id="info">
+            <div class="container">
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">NAME</label>
+                        <input type="text" id="name" name="name" placeholder="山田 花子" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">MAIL ADRESS</label>
+                        <input type="email" id="email" name="email" placeholder="example@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">PHONE MUMBER</label>
+                        <input type="tel" id="phone" name="phone" placeholder="090-1234-5678">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">MESSAGE</label>
+                        <textarea id="message" name="message" rows="5" placeholder="お問い合わせ内容をこちらにご記入ください。"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">送信</button>
+                </form>
+            </div>
+        </section><br>
+
+        <!-- 確認メッセージモーダル -->
+        <div id="confirmationModal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <h3>お問い合わせありがとうございます</h3>
+                <p>確認メールをお送りしましたので、ご確認ください。</p>
+                <button onclick="closeModal()" class="btn-submit">閉じる</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h3>概要</h3>
+            <div class="salon-info">
+                <p class="salon-name">Auraleeネイルサロン</p>
+                <p class="salon-address">所在地　東京都新宿区舟町3-6 NO.ZO 2階</p>
+                <p class="salon-phone">お問い合わせ電話番号　0367098357</p>
+                <p class="salon-mail">メールアドレス　lilicajoy1209@gmail.com</p>
+                <p class="salon-opening">オープン日　2025年4月14日</p>
+                <p class="salon-owner">代表者名　森島梨々香</p>
+                <p class="salon-staff">従業員数　1名</p>
+                <p class="salon-business">事業内容　ネイルサロン</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/nav.js"></script>
+    <script src="contact.js"></script>
+
+
+</body>
+
+</html>
